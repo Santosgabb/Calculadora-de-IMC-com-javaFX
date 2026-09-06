@@ -20,7 +20,6 @@ Este projeto demonstra a aplicação prática de conceitos de Orientação a Obj
 
 ## 📸 Interface do Aplicativo
 
-> **Nota:** Adicione aqui uma captura de tela (print) da calculadora funcionando! Isso chama muita atenção de quem visita o repositório.
 
 ## 💻 Como executar o projeto localmente
 
